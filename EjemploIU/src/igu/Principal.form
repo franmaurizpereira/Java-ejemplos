@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="igu.Principal">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+    <constraints>
+      <xy x="20" y="20" width="371" height="402"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <component id="115fd" class="javax.swing.JLabel" binding="label1">
+        <constraints/>
+        <properties>
+          <font name="JetBrains Mono"/>
+          <horizontalAlignment value="10"/>
+          <horizontalTextPosition value="0"/>
+          <text value="Hola Mundo"/>
+          <verticalAlignment value="0"/>
+          <verticalTextPosition value="0"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
